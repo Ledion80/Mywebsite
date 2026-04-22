@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paneli i Adminit - hubKosova</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader-overlay"><div class="spinner"></div></div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="admin.html" class="logo"><span>hub</span>Kosova Admin</a>
+        <button class="toggle-btn" id="adminLogoutBtn" type="button">Dil</button>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container" id="adminPanel">
+        <div class="content-card">
+          <h1>Admin - Biletat</h1>
+          <p class="route-meta">Te gjitha biletat e krijuara ne platforme.</p>
+          <div id="adminRevenueSummary"></div>
+          <div id="adminUsersTable" style="margin: 1rem 0"></div>
+          <div id="bookingHistoryTable"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="container"><p>&copy; <span class="current-year"></span> hubKosova Admin.</p></div></footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

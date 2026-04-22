@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detajet e Linjës - hubKosova</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader-overlay">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo"><span>hub</span>Kosova</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="lines.html">Destinacionet</a></li>
+          <li><a href="schedule.html">Orari</a></li>
+          <li><a href="map.html">Harta</a></li>
+          <li><a href="booking-history.html">Biletat e mia</a></li>
+          <li><a href="admin-login.html">Admin</a></li>
+          <li><a href="contact.html">Rreth nesh</a></li>
+        </ul>
+        <button class="toggle-btn" id="darkModeToggle" type="button">Mënyra e errët</button>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div id="lineDetailsContent" class="content-card">
+          <h2>Detajet e linjës</h2>
+          <p class="route-meta">Zgjidh një linjë për të parë detajet e rezervimit.</p>
+        </div>
+      </div>
+    </main>
+    <div id="checkoutModal" class="modal hidden">
+      <div class="modal-card">
+        <h3>Pagesa</h3>
+        <div id="checkoutSummary"></div>
+        <div class="field">
+          <label for="paymentMethod">Metoda e pagesës</label>
+          <select id="paymentMethod">
+            <option value="Kartelë">Kartelë</option>
+            <option value="Në autobus">Në autobus</option>
+          </select>
+        </div>
+        <div id="cardPaymentFields" class="card-fields">
+          <div class="field">
+            <label for="cardName">Emri në kartelë</label>
+            <input id="cardName" type="text" placeholder="p.sh. Ledion Selimi" />
+          </div>
+          <div class="field">
+            <label for="cardNumber">Numri i kartelës</label>
+            <input id="cardNumber" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456" />
+          </div>
+          <div class="field">
+            <label for="cardExpiry">Skadimi (MM/YY)</label>
+            <input id="cardExpiry" type="text" inputmode="numeric" maxlength="5" placeholder="08/29" />
+          </div>
+          <div class="field">
+            <label for="cardCvv">CVV</label>
+            <input id="cardCvv" type="password" inputmode="numeric" maxlength="4" placeholder="123" />
+          </div>
+        </div>
+        <p id="paymentError" class="route-meta"></p>
+        <div class="modal-actions">
+          <button id="confirmPayment" class="btn btn-primary" type="button">Konfirmo</button>
+          <button id="closeCheckout" class="btn btn-secondary" type="button">Mbyll</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span class="current-year"></span> hubKosova.</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

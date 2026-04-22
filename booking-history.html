@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biletat e mia - hubKosova</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader-overlay"><div class="spinner"></div></div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo"><span>hub</span>Kosova</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="lines.html">Destinacionet</a></li>
+          <li><a href="booking-history.html">Biletat e mia</a></li>
+          <li><a href="admin-login.html">Admin</a></li>
+          <li><a href="contact.html">Rreth nesh</a></li>
+        </ul>
+        <button class="toggle-btn" id="darkModeToggle" type="button">Menyra e erret</button>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="content-card">
+          <h1>Historiku i biletave</h1>
+          <p class="route-meta">Ketu i sheh të gjitha biletat e rezervuara.</p>
+          <div id="bookingHistoryTable"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer"><div class="container"><p>&copy; <span class="current-year"></span> hubKosova.</p></div></footer>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hyrja e Adminit - hubKosova</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader-overlay"><div class="spinner"></div></div>
+    <main class="section">
+      <div class="auth-card">
+        <h1>Hyrja e adminit</h1>
+        <p class="route-meta">Vetem administratori ka qasje ne panel.</p>
+        <form id="adminLoginForm">
+          <div class="field">
+            <label for="adminUsername">Perdoruesi</label>
+            <input id="adminUsername" required />
+          </div>
+          <div class="field">
+            <label for="adminPassword">Fjalekalimi</label>
+            <input id="adminPassword" type="password" required />
+          </div>
+          <button class="btn btn-primary" type="submit">Hyr</button>
+          <p id="adminLoginMessage" class="route-meta"></p>
+        </form>
+        <p class="route-meta"></p>
+        <a href="index.html" class="btn btn-secondary" style="display:inline-block;margin-top:10px;text-decoration:none;">Kthehu ne Ballin</a>
+      </div>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
